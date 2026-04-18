@@ -1,0 +1,2 @@
+# EcommerceAppDotnetCoreAngular
+For LearningPurpose
